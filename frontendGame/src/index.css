@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  background-color: #fce7f3;
+  color: #831843;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+button {
+  @apply bg-pink-500 text-white font-bold py-2 px-6 rounded-lg cursor-pointer transition-colors;
+}
+
+button:hover {
+  @apply bg-pink-600;
+}
+
+button:disabled {
+  @apply bg-pink-200 cursor-not-allowed;
+}
+
+input {
+  @apply bg-white border border-pink-300 rounded-lg px-4 py-2 outline-none focus:border-yellow-400;
+}
